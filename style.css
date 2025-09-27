@@ -1,0 +1,247 @@
+body {
+  margin: 0;
+  padding: 30;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  position: sticky;
+  top: 0;
+  background: #333;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+header h1 {
+  margin: 0;
+  font-size: 22px;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+header h1:hover {
+  color: white;
+  transform: scale(1.1);
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+nav ul li {
+  margin-left: 20px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  margin: 10px;
+}
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+section {
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+/* Home Section */
+#home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: black;
+}
+#home img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: solid black;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+#home img:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Skills Section */
+#skills {
+  text-align: center;
+  background: #f5f7fa;
+  padding: 60px 20px;
+}
+#skills h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+/* Flex container for cards */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;        /* wrap to next row if needed */
+  justify-content: center;
+  gap: 20px;              /* space between cards */
+}
+
+/* Card container */
+.skill-card {
+  position: relative;
+  width: 375px;           /* card width */
+  height: 250px;          /* card height */
+  border-radius: 12px;
+  overflow: hidden;       /* important for image to fill container */
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Image fills the card completely */
+.skill-card img {
+  width: 100%;
+  object-fit: cover;      /* makes image cover container */
+  display: block;
+}
+
+/* Overlay text at bottom of image */
+.skill-card p {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  margin: 0;
+  padding: 10px;
+  background: rgba(0,0,0,0.5); /* semi-transparent overlay */
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Hover effect */
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* About Me section*/
+#about{
+    text-align: center;
+    background: #f5f7fa;
+  padding: 60px 20px;
+}
+.resume-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  background-color: #6c63ff;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.resume-btn:hover {
+  background-color: #4a47d5;
+  transform: scale(1.05);
+}
+.aboutme {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  margin: 20px auto;
+  max-width: 700px;
+  height:350px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+/* Certifications Section */
+#certifications {
+  text-align: center;
+  background: #eef2f7;
+  padding: 60px 20px;
+}
+#certifications h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+.certifications-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  width: 100%;
+  object-fit: cover;
+}
+.certifications-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.cert-card {
+  position: relative;
+  width: 300px;
+  height: 300px;         /* same height for uniformity */
+  border-radius: 12px;
+  overflow: hidden;      /* important for image to fill container */
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cert-card img {
+  width: 100%;
+  height: 100%;
+  gap: 50px;
+  object-fit: cover;     /* this makes image fully cover the card */
+  display: block;
+}
+
+.cert-card p {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  margin: 0;
+  padding: 10px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+.cert-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+footer a {
+  color: lightblue;
+  margin: 0 10px;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
